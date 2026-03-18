@@ -28,7 +28,6 @@ Chat Client (Feishu/web) ←→ OpenClaw Gateway ←→ acpx plugin ←→ acpx 
 |----------|-----------|-------------|
 | [openclaw-acp-cursor-installation-guide-en.md](openclaw-acp-cursor-installation-guide-en.md) | English | Full installation guide (11 steps, verification, usage, troubleshooting) |
 | [openclaw-acp-cursor-guide.md](openclaw-acp-cursor-guide.md) | 中文 | 完整配置指南（安装、验证、使用、踩坑记录） |
-| [openclaw-cursor-acp-pitfalls.md](openclaw-cursor-acp-pitfalls.md) | 中文 | 踩坑记录与修复方案（9 个常见问题详解） |
 
 ### Quick Start
 
@@ -63,7 +62,6 @@ Chat Client (Feishu/web) ←→ OpenClaw Gateway ←→ acpx plugin ←→ acpx 
 |------|------|------|
 | [openclaw-acp-cursor-installation-guide-en.md](openclaw-acp-cursor-installation-guide-en.md) | English | 完整安装手册（11 步、验证、使用、故障排除） |
 | [openclaw-acp-cursor-guide.md](openclaw-acp-cursor-guide.md) | 中文 | 完整配置指南（安装、验证、使用、踩坑记录） |
-| [openclaw-cursor-acp-pitfalls.md](openclaw-cursor-acp-pitfalls.md) | 中文 | 踩坑记录与修复方案（9 个常见问题详解） |
 
 ### 快速开始
 
